@@ -1,0 +1,6 @@
+pytest
+pytest-bdd
+requests
+jsonschema
+pytest-xdist
+responses
